@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Docker Volumes (CRITICAL: Do not commit these)
+ollama_data/
+qdrant_data/
+data/ollama_models/
+data/qdrant_storage/
+data/images/
+
+# System
+.DS_Store
+data/valuation_model.json
+data/valuation_model.json
+data/valuation_model.json
